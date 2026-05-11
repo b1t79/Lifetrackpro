@@ -1,0 +1,33 @@
+name: lifetrackpro
+description: LifeTrackPro - Personal Life Tracking App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^4.7.0
+  firebase_auth: ^6.4.0
+  cloud_firestore: ^6.3.0
+  google_fonts: ^8.1.0
+  intl: ^0.20.2
+  provider: ^6.1.2
+  pedometer: ^4.0.2
+  permission_handler: ^12.0.1
+  google_sign_in: ^6.3.0
+  googleapis: ^16.0.0
+  googleapis_auth: ^2.0.0
+  extension_google_sign_in_as_googleapis_auth: ^2.0.13
+  rxdart: ^0.28.0
+  table_calendar: ^3.1.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

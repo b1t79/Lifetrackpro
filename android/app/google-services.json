@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "902990876950",
+    "project_id": "lifetrackpro-90c2a",
+    "storage_bucket": "lifetrackpro-90c2a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902990876950:android:c636c3dae6e76e7b9a4037",
+        "android_client_info": {
+          "package_name": "com.bit.LifeTrackPro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "902990876950-uopct3fiefrulcb9su7ulkcspk78tdek.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bit.LifeTrackPro",
+            "certificate_hash": "cdfb5e891b2839201bc65bfc9ff8a7a61569fe80"
+          }
+        },
+        {
+          "client_id": "902990876950-q3q88gn3o3gac77su50em9fo70vn2deo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAz0496cwKUmCEiY7FxXL-g0oX7G7JmpGM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "902990876950-q3q88gn3o3gac77su50em9fo70vn2deo.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "902990876950-oa6mdmo5po5lp4al0ga6a4utpj7r33iq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lifetrackpro"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902990876950:android:a939abe5bb8fc6f99a4037",
+        "android_client_info": {
+          "package_name": "com.bit.lifetrackpro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "902990876950-q3q88gn3o3gac77su50em9fo70vn2deo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAz0496cwKUmCEiY7FxXL-g0oX7G7JmpGM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "902990876950-q3q88gn3o3gac77su50em9fo70vn2deo.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "902990876950-oa6mdmo5po5lp4al0ga6a4utpj7r33iq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lifetrackpro"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
